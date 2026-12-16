@@ -1,5 +1,7 @@
 # Restful-Booker API Tests
 
+[![API tests](https://github.com/NellieShen/postman-api-testing-showcase/actions/workflows/api-tests.yml/badge.svg)](https://github.com/NellieShen/postman-api-testing-showcase/actions/workflows/api-tests.yml)
+
 API tests built with Postman against the public [Restful-Booker](https://restful-booker.herokuapp.com) practice API. Test scripts are written in JavaScript using Postman's `pm` API with Chai assertions.
 
 ## What is tested
