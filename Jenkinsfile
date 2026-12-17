@@ -1,14 +1,15 @@
 pipeline {
     agent any
     stages {
-        stage('Install Newman') {
+        stage('Verify tools') {
             steps {
-                bat 'npm install --no-save newman newman-reporter-htmlextra'
+                bat 'node --version'
+                bat 'call newman --version'
             }
         }
         stage('Run API tests') {
             steps {
-                bat 'npx newman run restful-booker.postman_collection.json -r "cli,htmlextra" --reporter-htmlextra-export reports/api-test-report.html'
+                bat 'call newman run restful-booker.postman_collection.json -r "cli,htmlextra" --reporter-htmlextra-export reports/api-test-report.html'
             }
         }
     }
